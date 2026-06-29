@@ -2,6 +2,8 @@
 
 A Flask API that analyzes submitted text for AI-generation signals, returns a transparency label with a calibrated confidence score, and supports creator appeals. Built for AI 201, Project 4.
 
+**Walkthrough:** [Loom demo](https://www.loom.com/share/5c9d939ca8ff4738a0cdb322bf8efa13)
+
 ---
 
 ## Architecture
